@@ -1,4 +1,4 @@
-# Daily24Express Content Archive
+# Daily24Express Content 
 
 A starter repository for archiving Daily24Express website content with the site owner's authorization.
 
